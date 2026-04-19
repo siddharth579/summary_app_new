@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+requests
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+sqlalchemy
+python-dotenv
+pypdf
+groq
